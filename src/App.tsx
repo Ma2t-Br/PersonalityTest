@@ -130,17 +130,17 @@ const groupDescriptions = {
   },
   Rebeca: {
     title: "Creative and Challenger - Rebeca's Type",
-    description: "You are warm, social, and thrive on human connections. Like Rebeca, you have a natural ability to bring people together and create harmony in groups. You're empathetic, supportive, and find joy in helping others succeed. Your collaborative spirit and emotional intelligence make you a natural leader who inspires through encouragement and understanding.",
+    description: "You are creative, social, and loyal on human connections. Like Rebeca, you have a natural ability to bring people together and create harmony in groups. You're empathetic, supportive, and find joy during the sport and spend time in the nature with animals. Your collaborative spirit and emotional intelligence make you a natural leader who inspires through encouragement and understanding.",
     traits: ["Social", "Empathetic", "Confrontational", "Supportive", "Inspiring"]
   },
   Saoul: {
     title: "The Adventurer - Saoul's Type",
-    description: "You are energetic, spontaneous, and always ready for the next adventure. Like Saoul, you trust your instincts and aren't afraid to take risks. You bring excitement and creativity to everything you do, inspiring others to step out of their comfort zones. Your bold spirit and innovative thinking make you a natural catalyst for change and growth.",
+    description: "You are energetic, spontaneous, and always ready for the next adventure. Like Saul, you trust your instincts and aren't afraid to take risks. You bring excitement and creativity to everything you do, inspiring others to step out of their comfort zones. Your bold spirit and innovative thinking make you a natural catalyst for change and growth.",
     traits: ["Energetic", "Spontaneous", "Romantic", "Bold", "Innovative"]
   },
   Other: {
     title: "Investigator - Balanced Type",
-    description: "You are adaptable, peaceful, and bring balance to every situation. You have the unique ability to see multiple perspectives and find middle ground where others see conflict. Your calm presence and flexible approach make you an excellent mediator and supportive team member. You value harmony and create spaces where everyone can thrive.",
+    description: "You are grounded, consistent, and deeply reliable. Like Daniel, you value routine and find comfort in the familiar. Your thoughtful approach and calm presence bring a sense of stability to those around you. While others chase novelty, you find meaning in the everyday and beauty in simplicity. Your quiet strength and dependable nature make you someone people can truly count on.You are grounded, consistent, and deeply reliable. Like Daniel, you value routine and find comfort in the familiar. Your thoughtful approach and calm presence bring a sense of stability to those around you. While others chase novelty, you find meaning in the everyday and beauty in simplicity. Your quiet strength and dependable nature make you someone people can truly count on.",
     traits: ["Analytical", "Private", "Balanced", "Independent", "Reserved"]
   }
 };
